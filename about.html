@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me</title>
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body class="ab">
+
+<header class="header">
+  <a href="index.html" class="logo">Portfolio</a>
+  <nav class="navbar">
+    <a href="INDEXX.HTML">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="services.html">Services</a>
+     <a href="education.html">Education</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="about-section">
+  <div class="about-container">
+    <div class="about-right">
+      <h1 class="am">About Me</h1>
+      <p class="ba">
+        My name is <strong>M.V.S. Chandra Mouli</strong>. I am from Andhra and belong to a nuclear family.
+        I have completed my post-graduation from SVCN College, Nellore, with 80%.
+        I am good at SQL, HTML, CSS, Bootstrap, and Python (beginner level). I’m eager to
+        learn Python in depth. During my academic year, I made a project called
+        <strong>Music Mood Analyzer</strong> — it detects the user's emotion
+        (happy, sad, calm, energy, angry) and suggests suitable songs to improve their mood.
+        My role was <strong>Team Leader</strong>.<br><br>
+        My hobbies are traveling. My weakness is being a workaholic. My strengths are adaptability and multitasking.
+        My short-term goal is to get a job in a reputed company, and my long-term goal is to
+        achieve a professional position in my field.<br><br>
+        <em>So, that's all about me!</em>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Services Section Start -->
+<section class="services-section">
+  <h1>My Projects</h1>
+  <div class="services-container">
+
+    <!-- Project 1 Card -->
+    <div class="service-card">
+      <i class="fa-solid fa-utensils service-icon"></i>
+      <h2>SQL Food Ordering System</h2>
+      <p>Click below to see details</p>
+      <a href="#project1-card" class="mouli">View Details</a>
+    </div>
+
+    <!-- Project 2 Card -->
+    <div class="service-card">
+      <i class="fa-solid fa-music service-icon"></i>
+      <h2>Music Mood Analyzer</h2>
+      <p>Click below to see details</p>
+      <a href="#project2-card" class="mouli">View Details</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- Popup for Project 1 -->
+<div id="project1-card" class="card-overlay">
+  <div class="card">
+    <a href="#" class="close">&times;</a>
+    <h2>SQL Food Ordering System</h2>
+    <p>
+      <!-- Add your content here -->
+       This project implements an online food ordering system using a relational database ( SQL) The 
+system comprises several core entities, including Users, Restaurants, Orders, Menu Items, Payments, 
+Reviews, and Delivery. Each table is linked through appropriate primary and foreign key constraints, 
+ensuring relational integrity and minimizing redundancy. For example, user and restaurant details are 
+tied to orders, which further link to payments and deliveries. Similarly, customer feedback is captured 
+in the reviews table, allowing restaurants to maintain quality standards.
+ The project demonstrates practical SQL operations such as insertion, selection, joins, and 
+constraints, providing a complete backend solution for managing a food ordering platform. With 
+preloaded data for users, restaurants, and menu items, the system is capable of simulating end-to-end 
+workflows, including placing an order, processing payments through multiple modes, tracking delivery 
+status, and recording customer reviews.
+    </p>
+  </div>
+</div>
+
+<!-- Popup for Project 2 -->
+<div id="project2-card" class="card-overlay">
+  <div class="card">
+    <a href="#" class="close">&times;</a>
+    <h2>Music Mood Analyzer</h2>
+    <p>
+      
+       I created a Music Mood Analyzer project.
+In this project, we used some Machine Learning algorithms and front-end technologies.
+
+The main goal of this project is:
+When a user opens the website, it detects the user's face and analyzes their mood, then displays songs that match that mood*.
+    </p>
+  </div>
+</div>
+<!-- Services Section End -->
+
+
+
+
+
+</body>
+</html>
